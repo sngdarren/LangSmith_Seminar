@@ -1,0 +1,101 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+# Only exclude specific sensitive JSON files, not all JSON
+pixtalab-*.json
+*credentials*.json
+*secrets*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Personal data files
+*.ics
+*.csv
+schedule.db
+darren.sng@pixta.co.jp.ics
+
+# Database files (exclude sensitive ones, but allow sample databases)
+# *.db  # Commented out to allow chinook.db
+# Specifically exclude sensitive database files:
+schedule.db
+*personal*.db
+*private*.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database files (additional patterns)
+*.sqlite
+# *.db  # Commented out to allow chinook.db
+
+# Backup files
+*.bak
+*.backup
+
+# API keys and credentials (additional patterns)
+*api_key*
+*secret*
+*credential*
+*token*
+
+# Company-specific patterns
+*pixta*
+*clearml-lab*
+*atlassian* 
